@@ -1,7 +1,3 @@
-# Welcome to the LibManager wiki!
-
-Here is a list of features:
-
 ## 1) Login and Registration
 
 Users can log in with an existing account or can register a new one by clicking the “Don’t have an account” button. When a user registers, the system ensures that the email they enter is unique (ie. not found in our system) and valid using the EmailValidator class. This class uses a regular expression to ensure the input follows the format of “[name@domain.extension](mailto:name@domain.extension)”. The registration system also checks for a strong password by ensuring it contains at least 1 uppercase, 1 lowercase, 1 digit, and 1 symbol. This is done through a series of if statements that raise a flag when they have detected the type of character they are looking for, then anding the results (ie. all flags raised). Finally, the user can select the type of account they are trying to register (Student, Faculty, Non-Faculty, Visitor) and informs the user after completing registration that their account requires validation from management when selecting a type other than visitor.
