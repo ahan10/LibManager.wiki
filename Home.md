@@ -10,6 +10,6 @@ In this project we implemented 6 design patterns namely:
  - Facade Pattern
  - Singleton Pattern
 
-> A detailed explanation can be found under Design Patterns.
+> A detailed explanation can be found under [Design Patterns](https://github.com/ahan10/LibManager/wiki/Design-Patterns).
 
-> A list of features can be under [Features](https://github.com/ahan10/LibManager/wiki/Features)
+> A list of features can be under [Features](https://github.com/ahan10/LibManager/wiki/Features).
