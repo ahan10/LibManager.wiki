@@ -1,5 +1,3 @@
-# Design Patterns
-
 To complete this project we used 6 of the following [Design Patterns](https://www.javatpoint.com/design-patterns-in-java).
 
 ## Builder Pattern
